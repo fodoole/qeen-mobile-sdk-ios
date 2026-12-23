@@ -1148,6 +1148,499 @@
           },
           {
             "kind": "Function",
+            "name": "subscriptionPlanViewed",
+            "printedName": "subscriptionPlanViewed(plan:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Qeen.QeenSDK.SubscriptionPlan?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SubscriptionPlan",
+                    "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                    "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO22subscriptionPlanViewed4planyAC012SubscriptionD0VSg_tFZ",
+            "mangledName": "$s4Qeen0A3SDKO22subscriptionPlanViewed4planyAC012SubscriptionD0VSg_tFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionPlanSelected",
+            "printedName": "subscriptionPlanSelected(checkoutId:plan:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SubscriptionPlan",
+                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Qeen.QeenSDK.Money?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Money",
+                    "printedName": "Qeen.QeenSDK.Money",
+                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO24subscriptionPlanSelected10checkoutId4plan5valueySS_AC012SubscriptionD0VAC5MoneyVSgtFZ",
+            "mangledName": "$s4Qeen0A3SDKO24subscriptionPlanSelected10checkoutId4plan5valueySS_AC012SubscriptionD0VAC5MoneyVSgtFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionCheckoutStarted",
+            "printedName": "subscriptionCheckoutStarted(checkoutId:plan:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SubscriptionPlan",
+                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Qeen.QeenSDK.Money?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Money",
+                    "printedName": "Qeen.QeenSDK.Money",
+                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO27subscriptionCheckoutStarted10checkoutId4plan5valueySS_AC16SubscriptionPlanVAC5MoneyVSgtFZ",
+            "mangledName": "$s4Qeen0A3SDKO27subscriptionCheckoutStarted10checkoutId4plan5valueySS_AC16SubscriptionPlanVAC5MoneyVSgtFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionCouponApplied",
+            "printedName": "subscriptionCouponApplied(checkoutId:code:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO25subscriptionCouponApplied10checkoutId4codeySS_SStFZ",
+            "mangledName": "$s4Qeen0A3SDKO25subscriptionCouponApplied10checkoutId4codeySS_SStFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionPlaced",
+            "printedName": "subscriptionPlaced(checkoutId:plan:value:paymentMethod:autoRenew:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SubscriptionPlan",
+                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Qeen.QeenSDK.Money?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Money",
+                    "printedName": "Qeen.QeenSDK.Money",
+                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO18subscriptionPlaced10checkoutId4plan5value13paymentMethod9autoRenewySS_AC16SubscriptionPlanVAC5MoneyVSgSSSgSbSgtFZ",
+            "mangledName": "$s4Qeen0A3SDKO18subscriptionPlaced10checkoutId4plan5value13paymentMethod9autoRenewySS_AC16SubscriptionPlanVAC5MoneyVSgSSSgSbSgtFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionCompleted",
+            "printedName": "subscriptionCompleted(subscriptionId:checkoutId:plan:value:isTrial:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SubscriptionPlan",
+                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Qeen.QeenSDK.Money?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Money",
+                    "printedName": "Qeen.QeenSDK.Money",
+                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO21subscriptionCompleted0C2Id08checkoutE04plan5value7isTrialySS_SSAC16SubscriptionPlanVAC5MoneyVSgSbSgtFZ",
+            "mangledName": "$s4Qeen0A3SDKO21subscriptionCompleted0C2Id08checkoutE04plan5value7isTrialySS_SSAC16SubscriptionPlanVAC5MoneyVSgSbSgtFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionPlanChanged",
+            "printedName": "subscriptionPlanChanged(subscriptionId:previousPlanId:plan:value:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SubscriptionPlan",
+                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Qeen.QeenSDK.Money?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Money",
+                    "printedName": "Qeen.QeenSDK.Money",
+                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO23subscriptionPlanChanged0C2Id08previousdF04plan5valueySS_SSAC012SubscriptionD0VAC5MoneyVSgtFZ",
+            "mangledName": "$s4Qeen0A3SDKO23subscriptionPlanChanged0C2Id08previousdF04plan5valueySS_SSAC012SubscriptionD0VAC5MoneyVSgtFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionPaused",
+            "printedName": "subscriptionPaused(subscriptionId:reason:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO18subscriptionPaused0C2Id6reasonySS_SSSgtFZ",
+            "mangledName": "$s4Qeen0A3SDKO18subscriptionPaused0C2Id6reasonySS_SSSgtFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionResumed",
+            "printedName": "subscriptionResumed(subscriptionId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO19subscriptionResumed0C2IdySS_tFZ",
+            "mangledName": "$s4Qeen0A3SDKO19subscriptionResumed0C2IdySS_tFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "subscriptionCancelled",
+            "printedName": "subscriptionCancelled(subscriptionId:reason:endDate:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:4Qeen0A3SDKO21subscriptionCancelled0C2Id6reason7endDateySS_SSSgAHtFZ",
+            "mangledName": "$s4Qeen0A3SDKO21subscriptionCancelled0C2Id6reason7endDateySS_SSSgAHtFZ",
+            "moduleName": "Qeen",
+            "static": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "screen",
             "printedName": "screen(_:properties:)",
             "children": [
@@ -2687,6 +3180,810 @@
               },
               {
                 "kind": "Var",
+                "name": "subscriptionPlanViewed",
+                "printedName": "subscriptionPlanViewed",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Qeen.QeenSDK.SubscriptionPlan?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Qeen.QeenSDK.SubscriptionPlan?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(plan: Qeen.QeenSDK.SubscriptionPlan?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Qeen.QeenSDK.SubscriptionPlan?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "SubscriptionPlan",
+                                    "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                                    "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO22subscriptionPlanViewedyAeC012SubscriptionE0VSg_tcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO22subscriptionPlanViewedyAeC012SubscriptionE0VSg_tcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionPlanSelected",
+                "printedName": "subscriptionPlanSelected",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "SubscriptionPlan",
+                                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Qeen.QeenSDK.Money?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "Money",
+                                    "printedName": "Qeen.QeenSDK.Money",
+                                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO24subscriptionPlanSelectedyAESS_AC012SubscriptionE0VAC5MoneyVSgtcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO24subscriptionPlanSelectedyAESS_AC012SubscriptionE0VAC5MoneyVSgtcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionCheckoutStarted",
+                "printedName": "subscriptionCheckoutStarted",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "SubscriptionPlan",
+                                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Qeen.QeenSDK.Money?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "Money",
+                                    "printedName": "Qeen.QeenSDK.Money",
+                                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO27subscriptionCheckoutStartedyAESS_AC16SubscriptionPlanVAC5MoneyVSgtcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO27subscriptionCheckoutStartedyAESS_AC16SubscriptionPlanVAC5MoneyVSgtcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionCouponApplied",
+                "printedName": "subscriptionCouponApplied",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Swift.String) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Swift.String) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(checkoutId: Swift.String, code: Swift.String)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO25subscriptionCouponAppliedyAESS_SStcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO25subscriptionCouponAppliedyAESS_SStcAEmF",
+                "moduleName": "Qeen"
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionPlaced",
+                "printedName": "subscriptionPlaced",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?, Swift.String?, Swift.Bool?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?, Swift.String?, Swift.Bool?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money?, paymentMethod: Swift.String?, autoRenew: Swift.Bool?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "SubscriptionPlan",
+                                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Qeen.QeenSDK.Money?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "Money",
+                                    "printedName": "Qeen.QeenSDK.Money",
+                                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Swift.String?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "String",
+                                    "printedName": "Swift.String",
+                                    "usr": "s:SS"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Swift.Bool?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "Bool",
+                                    "printedName": "Swift.Bool",
+                                    "usr": "s:Sb"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO18subscriptionPlacedyAESS_AC16SubscriptionPlanVAC5MoneyVSgSSSgSbSgtcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO18subscriptionPlacedyAESS_AC16SubscriptionPlanVAC5MoneyVSgSSSgSbSgtcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionCompleted",
+                "printedName": "subscriptionCompleted",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?, Swift.Bool?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?, Swift.Bool?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(subscriptionId: Swift.String, checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money?, isTrial: Swift.Bool?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "SubscriptionPlan",
+                                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Qeen.QeenSDK.Money?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "Money",
+                                    "printedName": "Qeen.QeenSDK.Money",
+                                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Swift.Bool?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "Bool",
+                                    "printedName": "Swift.Bool",
+                                    "usr": "s:Sb"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO21subscriptionCompletedyAESS_SSAC16SubscriptionPlanVAC5MoneyVSgSbSgtcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO21subscriptionCompletedyAESS_SSAC16SubscriptionPlanVAC5MoneyVSgSbSgtcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionPlanChanged",
+                "printedName": "subscriptionPlanChanged",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Swift.String, Qeen.QeenSDK.SubscriptionPlan, Qeen.QeenSDK.Money?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(subscriptionId: Swift.String, previousPlanId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "SubscriptionPlan",
+                                "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Qeen.QeenSDK.Money?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "Money",
+                                    "printedName": "Qeen.QeenSDK.Money",
+                                    "usr": "s:4Qeen0A3SDKO5MoneyV"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO23subscriptionPlanChangedyAESS_SSAC012SubscriptionE0VAC5MoneyVSgtcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO23subscriptionPlanChangedyAESS_SSAC012SubscriptionE0VAC5MoneyVSgtcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionPaused",
+                "printedName": "subscriptionPaused",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Swift.String?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Swift.String?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(subscriptionId: Swift.String, reason: Swift.String?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Swift.String?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "String",
+                                    "printedName": "Swift.String",
+                                    "usr": "s:SS"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO18subscriptionPausedyAESS_SSSgtcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO18subscriptionPausedyAESS_SSSgtcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionResumed",
+                "printedName": "subscriptionResumed",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(subscriptionId: Swift.String)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO19subscriptionResumedyAESS_tcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO19subscriptionResumedyAESS_tcAEmF",
+                "moduleName": "Qeen"
+              },
+              {
+                "kind": "Var",
+                "name": "subscriptionCancelled",
+                "printedName": "subscriptionCancelled",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Qeen.QeenSDK.QeenEvent.Type) -> (Swift.String, Swift.String?, Swift.String?) -> Qeen.QeenSDK.QeenEvent",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(Swift.String, Swift.String?, Swift.String?) -> Qeen.QeenSDK.QeenEvent",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Tuple",
+                            "printedName": "(subscriptionId: Swift.String, reason: Swift.String?, endDate: Swift.String?)",
+                            "children": [
+                              {
+                                "kind": "TypeNominal",
+                                "name": "String",
+                                "printedName": "Swift.String",
+                                "usr": "s:SS"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Swift.String?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "String",
+                                    "printedName": "Swift.String",
+                                    "usr": "s:SS"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              },
+                              {
+                                "kind": "TypeNominal",
+                                "name": "Optional",
+                                "printedName": "Swift.String?",
+                                "children": [
+                                  {
+                                    "kind": "TypeNominal",
+                                    "name": "String",
+                                    "printedName": "Swift.String",
+                                    "usr": "s:SS"
+                                  }
+                                ],
+                                "usr": "s:Sq"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "Qeen.QeenSDK.QeenEvent.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "QeenEvent",
+                            "printedName": "Qeen.QeenSDK.QeenEvent",
+                            "usr": "s:4Qeen0A3SDKO0A5EventO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:4Qeen0A3SDKO0A5EventO21subscriptionCancelledyAESS_SSSgAGtcAEmF",
+                "mangledName": "$s4Qeen0A3SDKO0A5EventO21subscriptionCancelledyAESS_SSSgAGtcAEmF",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
                 "name": "custom",
                 "printedName": "custom",
                 "children": [
@@ -3326,6 +4623,259 @@
             "declKind": "Struct",
             "usr": "s:4Qeen0A3SDKO8LineItemV",
             "mangledName": "$s4Qeen0A3SDKO8LineItemV",
+            "moduleName": "Qeen",
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "isFromExtension": true,
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              }
+            ]
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "SubscriptionPlan",
+            "printedName": "SubscriptionPlan",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "planId",
+                "printedName": "planId",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV6planIdSSvp",
+                "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV6planIdSSvp",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV6planIdSSvg",
+                    "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV6planIdSSvg",
+                    "moduleName": "Qeen",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "name",
+                "printedName": "name",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV4nameSSSgvp",
+                "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV4nameSSSgvp",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Swift.String?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV4nameSSSgvg",
+                    "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV4nameSSSgvg",
+                    "moduleName": "Qeen",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "price",
+                "printedName": "price",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Qeen.QeenSDK.Money?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Money",
+                        "printedName": "Qeen.QeenSDK.Money",
+                        "usr": "s:4Qeen0A3SDKO5MoneyV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV5priceAC5MoneyVSgvp",
+                "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV5priceAC5MoneyVSgvp",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl",
+                  "RawDocComment"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Optional",
+                        "printedName": "Qeen.QeenSDK.Money?",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Money",
+                            "printedName": "Qeen.QeenSDK.Money",
+                            "usr": "s:4Qeen0A3SDKO5MoneyV"
+                          }
+                        ],
+                        "usr": "s:Sq"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV5priceAC5MoneyVSgvg",
+                    "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV5priceAC5MoneyVSgvg",
+                    "moduleName": "Qeen",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(planId:name:price:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SubscriptionPlan",
+                    "printedName": "Qeen.QeenSDK.SubscriptionPlan",
+                    "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "hasDefaultArg": true,
+                    "usr": "s:Sq"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Qeen.QeenSDK.Money?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Money",
+                        "printedName": "Qeen.QeenSDK.Money",
+                        "usr": "s:4Qeen0A3SDKO5MoneyV"
+                      }
+                    ],
+                    "hasDefaultArg": true,
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV6planId4name5priceAESS_SSSgAC5MoneyVSgtcfc",
+                "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV6planId4name5priceAESS_SSSgAC5MoneyVSgtcfc",
+                "moduleName": "Qeen",
+                "declAttributes": [
+                  "AccessControl"
+                ],
+                "init_kind": "Designated"
+              }
+            ],
+            "declKind": "Struct",
+            "usr": "s:4Qeen0A3SDKO16SubscriptionPlanV",
+            "mangledName": "$s4Qeen0A3SDKO16SubscriptionPlanV",
             "moduleName": "Qeen",
             "declAttributes": [
               "RawDocComment"
@@ -4695,140 +6245,140 @@
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "Dictionary",
-      "offset": 3423,
+      "offset": 5472,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "Array",
-      "offset": 4744,
-      "length": 375,
-      "value": "[\"product:view\", \"page:view\", \"wishlist:add\", \"cart:add\", \"cart:update\", \"cart:apply_coupon\", \"cart:remove_coupon\", \"cart:clear\", \"checkout:start\", \"checkout:set_payment_method\", \"checkout:set_shipping_details\", \"order:complete\", \"order:place\", \"order:refund\", \"user:sign_in\", \"user:sign_up\"]"
+      "offset": 7580,
+      "length": 692,
+      "value": "[\"product:view\", \"page:view\", \"wishlist:add\", \"cart:add\", \"cart:update\", \"cart:apply_coupon\", \"cart:remove_coupon\", \"cart:clear\", \"checkout:start\", \"checkout:set_payment_method\", \"checkout:set_shipping_details\", \"order:complete\", \"order:place\", \"order:refund\", \"user:sign_in\", \"user:sign_up\", \"subscription:plan_view\", \"subscription:plan_select\", \"subscription:checkout_start\", \"subscription:apply_coupon\", \"subscription:place\", \"subscription:complete\", \"subscription:plan_change\", \"subscription:pause\", \"subscription:resume\", \"subscription:cancel\"]"
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "IntegerLiteral",
-      "offset": 9749,
+      "offset": 15617,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12064,
+      "offset": 18968,
       "length": 5,
       "value": "\"USD\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12112,
+      "offset": 19016,
       "length": 5,
       "value": "\"EUR\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12160,
+      "offset": 19064,
       "length": 5,
       "value": "\"GBP\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12208,
+      "offset": 19112,
       "length": 5,
       "value": "\"JOD\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12256,
+      "offset": 19160,
       "length": 5,
       "value": "\"SAR\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12304,
+      "offset": 19208,
       "length": 5,
       "value": "\"AED\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12352,
+      "offset": 19256,
       "length": 5,
       "value": "\"EGP\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12400,
+      "offset": 19304,
       "length": 5,
       "value": "\"KWD\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12448,
+      "offset": 19352,
       "length": 5,
       "value": "\"QAR\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12496,
+      "offset": 19400,
       "length": 5,
       "value": "\"BHD\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12544,
+      "offset": 19448,
       "length": 5,
       "value": "\"OMR\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12592,
+      "offset": 19496,
       "length": 5,
       "value": "\"TRY\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12640,
+      "offset": 19544,
       "length": 5,
       "value": "\"CAD\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12688,
+      "offset": 19592,
       "length": 5,
       "value": "\"AUD\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12736,
+      "offset": 19640,
       "length": 5,
       "value": "\"JPY\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12784,
+      "offset": 19688,
       "length": 5,
       "value": "\"INR\""
     },
     {
       "filePath": "\/Users\/mohammedhawamdeh\/Desktop\/test-app-qp\/QeenSDK\/Sources\/QeenSDK\/QeenEvent.swift",
       "kind": "StringLiteral",
-      "offset": 12863,
+      "offset": 19767,
       "length": 15,
       "value": "\"^[A-Za-z]{3}$\""
     },

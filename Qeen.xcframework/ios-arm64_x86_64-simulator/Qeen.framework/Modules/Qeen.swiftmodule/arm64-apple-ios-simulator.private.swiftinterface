@@ -29,6 +29,16 @@ extension Qeen.QeenSDK {
     case orderRefunded(orderId: Swift.String, value: Qeen.QeenSDK.Money? = nil, items: [Qeen.QeenSDK.LineItem] = [], refundId: Swift.String? = nil, cartId: Swift.String? = nil, reason: Swift.String? = nil)
     case signedIn(method: Swift.String? = nil, email: Swift.String? = nil, phone: Swift.String? = nil)
     case signedUp(method: Swift.String? = nil, email: Swift.String? = nil, phone: Swift.String? = nil)
+    case subscriptionPlanViewed(plan: Qeen.QeenSDK.SubscriptionPlan? = nil)
+    case subscriptionPlanSelected(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil)
+    case subscriptionCheckoutStarted(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil)
+    case subscriptionCouponApplied(checkoutId: Swift.String, code: Swift.String)
+    case subscriptionPlaced(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil, paymentMethod: Swift.String? = nil, autoRenew: Swift.Bool? = nil)
+    case subscriptionCompleted(subscriptionId: Swift.String, checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil, isTrial: Swift.Bool? = nil)
+    case subscriptionPlanChanged(subscriptionId: Swift.String, previousPlanId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil)
+    case subscriptionPaused(subscriptionId: Swift.String, reason: Swift.String? = nil)
+    case subscriptionResumed(subscriptionId: Swift.String)
+    case subscriptionCancelled(subscriptionId: Swift.String, reason: Swift.String? = nil, endDate: Swift.String? = nil)
     case custom(eventName: Swift.String, properties: [Swift.String : Any] = [:])
     public var name: Swift.String {
       get
@@ -43,6 +53,12 @@ extension Qeen.QeenSDK {
     public let category: Swift.String?
     public let variantId: Swift.String?
     public init(productId: Swift.String, quantity: Swift.Int = 1, unitPrice: Qeen.QeenSDK.Money? = nil, name: Swift.String? = nil, category: Swift.String? = nil, variantId: Swift.String? = nil)
+  }
+  public struct SubscriptionPlan {
+    public let planId: Swift.String
+    public let name: Swift.String?
+    public let price: Qeen.QeenSDK.Money?
+    public init(planId: Swift.String, name: Swift.String? = nil, price: Qeen.QeenSDK.Money? = nil)
   }
   public struct Money {
     public let amount: Swift.Double
@@ -99,6 +115,16 @@ public enum QeenSDK {
   public static func orderRefunded(orderId: Swift.String, value: Qeen.QeenSDK.Money? = nil, items: [Qeen.QeenSDK.LineItem] = [], refundId: Swift.String? = nil, cartId: Swift.String? = nil, reason: Swift.String? = nil)
   public static func signedIn(method: Swift.String? = nil, email: Swift.String? = nil, phone: Swift.String? = nil)
   public static func signedUp(method: Swift.String? = nil, email: Swift.String? = nil, phone: Swift.String? = nil)
+  public static func subscriptionPlanViewed(plan: Qeen.QeenSDK.SubscriptionPlan? = nil)
+  public static func subscriptionPlanSelected(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil)
+  public static func subscriptionCheckoutStarted(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil)
+  public static func subscriptionCouponApplied(checkoutId: Swift.String, code: Swift.String)
+  public static func subscriptionPlaced(checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil, paymentMethod: Swift.String? = nil, autoRenew: Swift.Bool? = nil)
+  public static func subscriptionCompleted(subscriptionId: Swift.String, checkoutId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil, isTrial: Swift.Bool? = nil)
+  public static func subscriptionPlanChanged(subscriptionId: Swift.String, previousPlanId: Swift.String, plan: Qeen.QeenSDK.SubscriptionPlan, value: Qeen.QeenSDK.Money? = nil)
+  public static func subscriptionPaused(subscriptionId: Swift.String, reason: Swift.String? = nil)
+  public static func subscriptionResumed(subscriptionId: Swift.String)
+  public static func subscriptionCancelled(subscriptionId: Swift.String, reason: Swift.String? = nil, endDate: Swift.String? = nil)
   public static func screen(_ name: Swift.String, properties: [Swift.String : Any]? = nil)
   public static func reset()
   public static func flush()
